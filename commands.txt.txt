@@ -1,0 +1,6 @@
+# SSH bağlantısı için:
+ssh -i "i2i-Key.pem" ubuntu@51.20.32.155
+
+# Dosya oluşturma ve okuma:
+echo "Hello i2i Academy!" > hello.txt
+cat hello.txt
